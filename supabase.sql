@@ -1,0 +1,12 @@
+create table public.content(id uuid primary key default gen_random_uuid(),kind text not null check(kind in('listing','post','testimonial')),data jsonb not null,published boolean not null default true,created_at timestamptz not null default now());
+create unique index on public.content(kind,(data->>'slug'));
+create table public.admins(user_id uuid primary key references auth.users on delete cascade);
+alter table public.content enable row level security;
+alter table public.admins enable row level security;
+create function public.is_admin() returns boolean language sql stable security definer set search_path='' as $$select exists(select 1 from public.admins where user_id=auth.uid())$$;
+grant select on public.content to anon,authenticated;
+grant insert,update,delete on public.content to authenticated;
+create policy "read published" on public.content for select using(published or public.is_admin());
+create policy "admins manage" on public.content for all to authenticated using(public.is_admin()) with check(public.is_admin());
+insert into storage.buckets(id,name,public) values('media','media',true);
+create policy "admins upload" on storage.objects for insert to authenticated with check(bucket_id='media' and public.is_admin());

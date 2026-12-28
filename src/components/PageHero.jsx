@@ -1,0 +1,2 @@
+import {Img} from './ui'
+export default function PageHero({title,text,image}){return <section className="relative isolate bg-navy text-ivory"><Img eager src={image} alt="" className="absolute inset-0 -z-10 size-full"/><div className="absolute inset-0 -z-10 bg-navy/75"/><div className="wrap py-24 md:py-36"><h1 className="max-w-3xl text-ivory">{title}</h1><p className="mt-6 max-w-xl border-l border-gold pl-5 text-lg">{text}</p></div></section>}

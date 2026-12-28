@@ -1,0 +1,4 @@
+{"rewrites":[{"source":"/sitemap.xml","destination":"/api/sitemap"},
+{"source":"/properties/:slug","destination":"/api/meta?type=listing&slug=:slug"},
+{"source":"/insights/:slug","destination":"/api/meta?type=post&slug=:slug"},
+{"source":"/(.*)","destination":"/index.html"}]}
