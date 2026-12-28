@@ -1,4 +1,4 @@
-export const company={name:'mathadex Properties',rep:'Kareem Abosede',role:'Real Estate Consultant & Investment Advisor',phone:'08121950269',
+export const company={name:'mathadex Properties',rep:'Adebayo Seyi',role:'Real Estate Consultant & Investment Advisor',phone:'08121950269',
 whatsapp:'https://wa.me/message/7TMXCHNXWNQZ01',instagram:'https://instagram.com/mathadexproperties',handle:'@mathadexproperties',
 formWhatsApp:'2349039977439', // enquiry form recipient: digits only
 facebook:'https://facebook.com/mathadexproperties',tiktok:'https://tiktok.com/@mathadexproperties', // confirm these
