@@ -30,7 +30,7 @@ return <AnimatePresence>
 key="bhos-loader"
 role="status"
 aria-live="polite"
-aria-label="Loading BHOS Properties"
+aria-label="Loading Mathadex Properties"
 initial={{opacity:1}}
 exit={{opacity:0}}
 transition={{duration:reduce?0.2:0.55,ease:'easeInOut'}}
@@ -47,7 +47,7 @@ animate={{opacity:1,y:0}}
 transition={{duration:0.6,delay:reduce?0:0.2}}
 className="font-serif text-3xl tracking-wide text-ivory"
 >
-BHOS Properties
+Mathadex Properties
 </motion.p>
 
 <motion.p
