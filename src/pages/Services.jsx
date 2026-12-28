@@ -1,9 +1,9 @@
 import {useEffect} from 'react'
 import {Link} from 'react-router-dom'
 import {motion} from 'framer-motion'
-import {Home,TrendingUp,MapPinned,BedDouble,Building2,MessagesSquare,Check,Plus,MessageCircle,Phone} from 'lucide-react'
+import {Home,TrendingUp,MapPinned,BedDouble,Building2,MessagesSquare,Check,Plus,Phone} from 'lucide-react'
+import {WhatsAppButton} from '../components/ui'
 
-const WHATSAPP='https://wa.me/message/7TMXCHNXWNQZ01'
 const PHONE='08121950269'
 const photo=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=75`
 
@@ -37,7 +37,7 @@ benefits:['Focused one-to-one discussion','Review of your options','Red flags to
 const steps=[['Tell us your goal','Share your budget, preferred location and timeline.'],['Review options','We discuss suitable opportunities and their trade-offs.'],['Inspect and verify','View the property and have a lawyer check the documents.'],['Complete with clarity','Confirm terms and costs in writing before you pay.']]
 const faqs=[['Do I need a budget before we talk?','A rough range helps, but you can start with your goal and refine the budget together.'],['Should I still use a lawyer?','Yes. Have an independent property lawyer verify title and review agreements before you pay.'],['Are investment returns guaranteed?','No. Property values and rental income can rise or fall.'],['Can I enquire about Ghana, Kenya or Qatar?','Yes, ask us what is currently available. We do not assume an active listing in any destination.']]
 
-const WhatsApp=({className='btn'})=><a className={className} href={WHATSAPP} target="_blank" rel="noreferrer"><MessageCircle size={18}/>Speak with an advisor</a>
+const WhatsApp=({className='btn'})=><WhatsAppButton className={className}/>
 
 export default function Services(){
 useEffect(()=>{document.title='Services | BHOS Properties';document.querySelector('meta[name="description"]')?.setAttribute('content','Property sales, investment advisory, land acquisition and consultation from BHOS Properties.')},[])
